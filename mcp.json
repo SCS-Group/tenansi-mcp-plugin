@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "tenansi": {
+      "url": "https://mcp.tenansi.net/mcp",
+      "auth": {
+        "CLIENT_ID": "4l59ds6md6kt68vo4gsls68ec1",
+        "scopes": [
+          "https://mcp.tenansi.net/mcp/portfolio.read",
+          "https://mcp.tenansi.net/mcp/portfolio.write"
+        ]
+      }
+    }
+  }
+}

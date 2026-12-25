@@ -1,0 +1,16 @@
+{
+  "name": "tenansi",
+  "description": "Connect Grok Build to Tenansi to look up properties and units and prepare portfolio updates for approval in Tenansi Shell.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tenansi"
+  },
+  "homepage": "https://tenansi.net/mcp/",
+  "logo": "assets/tenansi.png",
+  "keywords": [
+    "property-management",
+    "real-estate",
+    "mcp"
+  ],
+  "repository": "https://github.com/SCS-Group/tenansi-mcp-plugin"
+}
