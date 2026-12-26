@@ -12,5 +12,6 @@
     "real-estate",
     "mcp"
   ],
-  "repository": "https://github.com/SCS-Group/tenansi-mcp-plugin"
+  "repository": "https://github.com/SCS-Group/tenansi-mcp-plugin",
+  "license": "MIT"
 }

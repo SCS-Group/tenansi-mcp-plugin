@@ -30,3 +30,9 @@ unit details, or tenant contact information. Tenansi administrators can
 disable portfolio MCP access for their organization.
 
 [Privacy](https://app.tenansi.net/privacy-policy) · [Terms](https://app.tenansi.net/terms) · [Support](https://app.tenansi.net/support)
+
+## License
+
+The connector files and documentation are available under the [MIT License](LICENSE).
+SCS Group reserves the rights to the Tenansi logo and trademarks. The hosted
+Tenansi MCP service is subject to the [Tenansi Terms](https://app.tenansi.net/terms).
