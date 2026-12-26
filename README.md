@@ -34,5 +34,6 @@ disable portfolio MCP access for their organization.
 ## License
 
 The connector files and documentation are available under the [MIT License](LICENSE).
-SCS Group reserves the rights to the Tenansi logo and trademarks. The hosted
-Tenansi MCP service is subject to the [Tenansi Terms](https://app.tenansi.net/terms).
+The MIT license covers the connector files and documentation. SCS Group reserves
+rights in the Tenansi logo in [assets](assets/) and in the Tenansi trademarks.
+The hosted Tenansi MCP service is subject to the [Tenansi Terms](https://app.tenansi.net/terms).
